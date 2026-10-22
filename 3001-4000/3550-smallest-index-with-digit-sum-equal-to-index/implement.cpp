@@ -1,0 +1,19 @@
+class Solution {
+public:
+    int sumDigit(int x) {
+        int res = 0;
+        while (x) {
+            res += x % 10;
+            x /= 10;
+        }
+        return res;
+    }
+
+    int smallestIndex(vector<int>& nums) {
+        int n = nums.size();
+        for (int i = 0; i < n; i++) {
+            if (sumDigit(nums[i]) == i) return i;
+        }
+        return -1;
+    }
+};
