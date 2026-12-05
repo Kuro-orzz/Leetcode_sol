@@ -19,7 +19,7 @@
 ## ✨ Next target
 
 
-🧥 **LeetCode Hoodie** — `10,826 / 16,000` pts (`68%`)
+🧥 **LeetCode Hoodie** — `11,231 / 16,000` pts (`70%`)
 
 <img src="assets/current_points.png" width="200">
 
